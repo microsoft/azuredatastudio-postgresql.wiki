@@ -4,6 +4,6 @@ Welcome to the azuredatastudio-postgresql Wiki. These pages are primarily intend
 
 Please refer to the sidebar (on the right) for details on Project Management, Contributing to Code, and Documentation.
 
-If you are looking for more information on using PostgreSQL extension for Azure Data Studio, please visit our [extension portal](https://aka.ms/azuredatastudio-postgresql)
+If you are looking for more information on using PostgreSQL extension for Azure Data Studio, please visit our [extension portal](https://docs.microsoft.com/sql/azure-data-studio/quickstart-postgres)
 
 You can find more information on using Azure Data Studio, @ [Azure Data Studio portal](https://aka.ms/azuredatastudio)
