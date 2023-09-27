@@ -35,10 +35,6 @@ yarn
 yarn run compile
 ```
 
-### Debug extension
-
-[Debugging extension with VS Code](https://github.com/Microsoft/azuredatastudio/wiki/Debugging-an-Extension-with-VS-Code)
-
 ### Packaging
 
 Install vsce by running `npm install -g vsce` to be able to be to create a vsix package
@@ -54,10 +50,12 @@ git clean -fxd
 
 ## Development Workflow
 
+### Debug extension
+[Debugging extension with VS Code](https://github.com/Microsoft/azuredatastudio/wiki/Debugging-an-Extension-with-VS-Code)
+
 ### Debugging
 You can use VS Code to debug the PostgreSQL extension on Azure Data Studio.
 
-#### Using VSCode
 [Debugging extension with VS Code](https://github.com/Microsoft/azuredatastudio/wiki/Debugging-an-Extension-with-VS-Code)
 Once you've downloaded the extension, launching the debugger will initiate an ADS window using the local repository. Ensure you set breakpoints within the compiled JavaScript code; breakpoints in TypeScript won't be effective.
 
