@@ -14,8 +14,8 @@ git clone https://github.com/Microsoft/azuredatastudio-postgresql.git
 ### Installing Prerequisites
 
 - [Git](https://git-scm.com)
-- [Node.JS](https://nodejs.org/en/about/releases/) `= v8.11.1`
-- [NPM](https://www.npmjs.com/get-npm) `= v4.2.0`
+- [Node.JS](https://nodejs.org/en/about/releases/) `= v18.17.1`
+- [NPM](https://www.npmjs.com/get-npm) `= v9.6.7`
 - [Yarn](https://yarnpkg.com/en/), install by opening a Powershell window after installing Node and running `npm i -g yarn`
 - [Gulp](https://gulpjs.org/getting-started.html), install using `npm install --global gulp-cli`
 
@@ -55,10 +55,13 @@ git clean -fxd
 ## Development Workflow
 
 ### Debugging
-You can either VS Code to debug the PostgreSQL extension on Azure Data Studio.
+You can use VS Code to debug the PostgreSQL extension on Azure Data Studio.
 
 #### Using VSCode
 [Debugging extension with VS Code](https://github.com/Microsoft/azuredatastudio/wiki/Debugging-an-Extension-with-VS-Code)
+Once you've downloaded the extension, launching the debugger will initiate an ADS window using the local repository. Ensure you set breakpoints within the compiled JavaScript code; breakpoints in TypeScript won't be effective.
+
+Notice that the debugger utilizes the 'pgtoolsservice' defined in the [config.json](https://github.com/microsoft/azuredatastudio-postgresql/blob/master/src/config.json) file without explicitly giving local pgtoolsservice directory to ADS extension setting. To leverage your local version of pgtoolsservice as the backend, refer to [pgtoolsservice debugging page](https://github.com/microsoft/pgtoolsservice/wiki/How-to-Contribute#remote-debugging-with-vs-code) for further guidance.
 
 ## Work Branches
 Even if you have push rights on the Microsoft/azuredatastudio-postgresql repository, you should create a personal fork and create feature branches there when you need them. This keeps the main repository clean and your personal workflow cruft out of sight.
